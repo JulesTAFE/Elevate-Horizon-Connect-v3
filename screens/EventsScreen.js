@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, FlatList, Text, TextInput, View } from 'react-native';
+import { Button, FlatList, Pressable, Text, TextInput, View } from 'react-native';
 const filters = ['Today', 'Athletics', 'Fitness', 'Music', 'Social', 'Outdoors', 'Family', 'Popular'];
 
 
@@ -12,7 +12,7 @@ const events = [
   { id: '6', title: 'Shrek 2 Reenactment', time: '09:30-11:30', location: 'Far Far Away', spots: '300', category: 'Family', date: 'today'}
 ]
 
-export default function HomeScreen() {
+export default function EventsScreen({navigation}) {
   const [search, setSearch] = useState('');
   const [selectedFilter, setSelectedFilter] = useState('All');
     const filteredEvents = events.filter(event =>
@@ -71,13 +71,15 @@ export default function HomeScreen() {
   data={filteredEvents}
   keyExtractor={(item) => item.id}
   renderItem={({ item }) => (
-    <View style={{ backgroundColor: 'white', borderRadius: 12, padding: 12, marginHorizontal: 10, marginBottom: 10 }}>
+    <Pressable onPress={() => navigation.navigate("EventRegister", {event: item})}>
+      <View style={{ backgroundColor: 'white', borderRadius: 12, padding: 12, marginHorizontal: 10, marginBottom: 10 }}>
       <Text style={{ fontSize: 18, fontWeight: 'bold' }}>{item.title}</Text>
       <Text>{item.time}</Text>
       <Text>{item.location}</Text>
       <Text>Spots remaining: {item.spots}</Text>
       <Text>Spots remaining: {item.date}</Text>
-    </View>
+      </View>
+    </Pressable>
     )}
   />
     </View>
