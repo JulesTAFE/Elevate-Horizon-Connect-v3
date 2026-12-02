@@ -36,10 +36,10 @@ export default function EventsScreen({navigation}) {
           fontSize: 16,
         }}
       />
-      <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4 }}>
+      <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4, marginLeft: 20, marginRight: 20, marginBottom: 5  }}>
         <Button title="All" onPress={() => setSelectedFilter('All')} />
       </View>
-        <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4 }}>
+        <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4, marginLeft: 20, marginRight: 20 }}>
           <Button title="Today" onPress={() => setSelectedFilter('Today')} />
         </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 5, marginLeft: 10, marginTop: 15 }}>

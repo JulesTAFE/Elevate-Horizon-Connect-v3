@@ -24,7 +24,7 @@ export default function HomeScreen() {
 
   return (
     <View>
-      <Text style={{ fontSize: 27, marginLeft: 10, marginBottom: 50, marginTop: 20 }}>Elevate Horizon Connect</Text>
+      <Text style={{ fontSize: 27, fontWeight: 50, marginLeft: 10, marginBottom: 15, marginTop: 25 }}>Elevate Horizon Connect</Text>
       <Text style={{ fontSize: 35, marginLeft: 10, marginBottom: 15 }}>Welcome</Text>
       <Text style={{ fontSize: 15, marginLeft: 10, marginBottom: 15 }}>Find and register for community events</Text>
       <Text style={{ fontSize: 20, marginLeft: 10, marginBottom: 5 }}>Search for events:</Text>
@@ -43,10 +43,10 @@ export default function HomeScreen() {
           fontSize: 16,
         }}
       />
-      <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4 }}>
+      <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4, marginBottom: 5, marginLeft: 10, marginRight: 10 }}>
         <Button title="All" onPress={() => setSelectedFilter('All')} />
       </View>
-        <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4 }}>
+        <View style={{ borderWidth: 2, borderColor: '#333333', borderRadius: 4, marginLeft: 10, marginRight: 10  }}>
           <Button title="Today" onPress={() => setSelectedFilter('Today')} />
         </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 5, marginLeft: 10, marginTop: 15 }}>
